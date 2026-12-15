@@ -37,6 +37,7 @@
 \usepackage[final]{pdfpages}
 
 \definecolor{cvcolor}{RGB}{56, 115, 178}
+\newcommand{\gioco}[1]{\textbf{\textcolor{red}{#1}}} % nomi dei giochi: grassetto rosso
 
 
 %\setlength{\hintscolumnwidth}{3cm} % Uncomment to change the width of the dates column
@@ -53,13 +54,13 @@
 
 % All information in this block is optional, comment out any lines you don't need
 \title{Curriculum Vitae}
-\address{}{27058 - Voghera (PV) - Italia}
-\mobile{(+39) 333 6567094}
+%\address{}{27058 - Voghera (PV) - Italia}
+%\mobile{(+39) 333 6567094}
 %\phone{(000) 111 1112}
 %\fax{(000) 111 1113}
 \email{dariogangi@hotmail.com}
 %\homepage{staff.org.edu/~jsmith}{staff.org.edu/$\sim$jsmith} % The first argument is the url for the clickable link, the second argument is the url displayed in the template - this allows special characters to be displayed such as the tilde in this example
-%\extrainfo{additional information}
+\extrainfo{Dario Gangi - Curriculum Vitae}
 \photo[120pt][0.4pt]{pictures/foto} % The first bracket is the picture height, the second is the thickness of the frame around the picture (0pt for no frame)
 %\quote{"A witty and playful quotation" - John Smith}
 
@@ -74,17 +75,14 @@
 \makecvtitle % Print the CV title
 
 \section{INFORMAZIONI PERSONALI}
-\textbf{Nome}: \hspace{8mm} Dario Gangi
-\\
-\textbf{Residenza}: \hspace{1.5mm} Voghera (PV)
-\\
-\textbf{Cellulare}: \hspace{4mm} (+39) 333 65 67 094
-\\
-\textbf{Email}: \hspace{9.5mm} dariogangi@hotmail.com
-\\
-\textbf{Skype}: \hspace{8.5mm} dario.gangi
-\\
-\textbf{Linkedin}: \hspace{5.0mm} \url{https://www.linkedin.com/in/dario-gangi-130102132}
+\noindent\begin{tabular}{@{}p{2.6cm}l@{}}
+\textbf{Nome}: & Dario Gangi \\
+\textbf{Provincia di}\newline\textbf{residenza}: & Pavia \\
+\textbf{Cellulare}: & (+39) 333 65 67 094 \\
+\textbf{Email}: & dariogangi@hotmail.com \\
+%\textbf{Skype}: & dario.gangi \\
+\textbf{Linkedin}: & \url{https://www.linkedin.com/in/dario-gangi-130102132} \\
+\end{tabular}
 
 %----------------------------------------------------------------------------------------
 %	WORK EXPERIENCE SECTION
@@ -93,100 +91,105 @@
 \section{ESPERIENZE}
 
 \subsection{Lavorative}
-\cventry{12/2025-OGGI}{Technical Game Designer}{AvantGarden Games}{Full Remote}{}
+\cventry{12/2025-OGGI}{Technical Game Designer}{AvantGarden Games}{Milano - Full Remote}{}
 {
 	\begin{itemize}
 		\item Game Design (Technical Game Designer)
 	\end{itemize}
 }
 
-\cventry{11/2023-OGGI}{Game Design e Game Programmer}{Self Employed}{Voghera}{}
+\cventry{11/2023-OGGI}{Game Design, Level Design e Game Programming}{Self Employed}{Voghera}{}
 {
 	\begin{itemize}
-		\item Sviluppo indipendente di videogiochi (programmazione e game design)
-		\item \textbf{Faroda}: pubblicato il 19 Novembre 2026 su Steam ed Epic Games Store
+		\item Sviluppo indipendente di videogiochi (game design e programmazione)
+		\item Sito: \url{https://www.pucciosoft.eu}
+		\item \gioco{Faroda}: pubblicato il 19 Novembre 2026 su Steam, Epic Games Store. 
 		\begin{itemize}
 			\item \url{https://store.steampowered.com/app/3585880/Faroda/}
+			\item \url{https://store.epicgames.com/p/faroda-64c557?lang=it}
 		\end{itemize}
-		\item Linguaggi utilizzati: C++, Blueprint
-		\item Strumenti utilizzati: Unreal Engine 5, Microsoft Visual Studio, Perforce Helix Core, Tiled, paint.net, DaVinci Resolve, Confluence, Trello
+                     \item In uscita su Nintendo Switch (2027)
+		\item Linguaggi utilizzati: Blueprint, C++
+		\item Strumenti utilizzati: Unreal Engine 5, Perforce Helix Core, Tiled, paint.net, Confluence, Trello, Microsoft Visual Studio, DaVinci Resolve
 		\item Piattaforme: Windows (Steam, Epic Game Store)
 	\end{itemize}
 }
 
-\cventry{07/2017-11/2023}{Programmatore}{Milestone s.r.l. (Plaion - Embracer Group)}{Milano}{}
+\cventry{07/2017-11/2023}{Game Developer}{Milestone s.r.l. (Plaion - Embracer Group)}{Milano}{}
 {
 	\begin{itemize}
-		\item Sviluppo videogiochi:
+		\item Giochi sviluppati:
 		\begin{itemize}
-			\item Monster Energy Supercross The Official Videogame 3 (Game Logics \& UI Programmers)
-			\item MXGP 2019 (Game Programmers)
-			\item Monster Energy Supercross The Official Videogame 2 (Game Logics \& UI Programmers)
-			\item MXGP Pro (Game Logics \& UI Programmers)
-			\item Monster Energy Supercross The Official Videogame (Game Programmers)
-			\item Hot Wheels: Unleashed (Game Programmers)
-			\item Hot Wheels: Unleashed 2 - Turbocharged (Gameplay Programmer)
+			\item \gioco{Hot Wheels: Unleashed 2 - Turbocharged}
+                               \item \gioco{Hot Wheels: Unleashed}
+			\item \gioco{Monster Energy Supercross The Official Videogame 3}
+			\item \gioco{MXGP 2019}
+			\item \gioco{Monster Energy Supercross The Official Videogame 2}
+			\item \gioco{MXGP Pro}
+			\item \gioco{Monster Energy Supercross The Official Videogame}
 		\end{itemize}
-		\item Linguaggi utilizzati: C++, Blueprint, SQL 
-		\item Strumenti utilizzati: Microsoft Visual Studio, Unreal Engine 4, Unreal Engine 5, Perforce Helix Core, SQLiteStudio, Jira, Confluence, Swarm, Jenkins
+		%\item Linguaggi utilizzati: Blueprint, C++, SQL 
+		\item Strumenti utilizzati: Unreal Engine 4, Unreal Engine 5, Blueprint, Perforce Helix Core, SQLiteStudio, Jira, Confluence, Swarm, Jenkins, Microsoft Visual Studio
 		\item Piattaforme: Windows (Steam, Microsoft Game Store, Epic Game Store), Linux (versioni server), Xbox One, PS4, Nintendo Switch, Xbox Series S/X, PS5, Google Stadia.
 	\end{itemize}
 }
 
-\cventry{02/2017--07/2017}{Programmatore}{EUCENTRE (European Centre for Training and Research in Earthquake Engineering)}{Pavia}{}
+\cventry{02/2017--07/2017}{Web Developer}{EUCENTRE (European Centre for Training and Research in Earthquake Engineering)}{Pavia}{}
 {
 	\begin{itemize}
-		\item Sviluppo di applicazioni web e siti web:
+		\item UX design e sviluppo web:
 		\begin{itemize}
 			\item DeSigna - applicazione web per la protezione civile
 			\item Intranet - gestionale interno di Eucentre
 			\item 7aese conference - sito della conferenza 7aese 
 		\end{itemize}
-		\item Linguaggi utilizzati: Java (JSP), HTML, Javascript, SQL, PHP
-		\item Strumenti utilizzati: Apache Tomcat, Eclipse, NetBeans, jQuery, Konckout.js, Google Charts, Notepad++, SVN, PostgreSQL, Wordpress, phpMyAdmin, MySQL
+		%\item Linguaggi utilizzati: Java (JSP), HTML, Javascript, SQL, PHP
+		%\item Strumenti utilizzati: Apache Tomcat, Eclipse, NetBeans, jQuery, Konckout.js, Google Charts, Notepad++, SVN, PostgreSQL, Wordpress, phpMyAdmin, MySQL
 	\end{itemize}
 }
 
-\cventry{11/2012--04/2013}{Programmatore}{Centro di Ricerca C.A.T.T.I.D. Universit\`{a} degli Studi "La Sapienza"}{Roma}{}
+\cventry{11/2012--04/2013}{App Developer}{Centro di Ricerca C.A.T.T.I.D. Universit\`{a} degli Studi "La Sapienza"}{Roma}{}
 {
 	\begin{itemize}
 		\item Tirocinio per Corso di Laurea Triennale in Informatica
-		\item Sviluppo di un'applicazione per Windows Phone 7
+		\item UX design e sviluppo di un'applicazione per Windows Phone 7
 		\item Utilizzo di C\# e Windows Phone SDK 7.1
 	\end{itemize}
 }
 
-\cventry{11/2008--01/2011}{Programmatore}{AIV c\textbackslash o Elemental srl}{Viale Ippocrate, 73, 00161 - Roma (Italia)}{}
+\cventry{11/2008--01/2011}{Game Developer}{AIV c\textbackslash o Elemental srl}{}{}
 {
 	\textbf{Attivit\`{a} o settore:} Game Development
+	\newline{}
+           \textbf{Progetto Sviluppato:} \gioco{Evil Heroes} (Xbox 360 - XBLA)
+	\newline{}
+	\url{https://www.youtube.com/watch?v=1DZfYs0DRuQ} 
 	%\newline{}
 	%\url{http://www.elementaldesign.it/}
-	\newline{}
-	\url{http://www.aiv01.it/IT/Progetti/9/Evil_heroes/330} 
-	\begin{itemize}
-		\item Programmazione C\textbackslash C++
-		\begin{itemize}
-			\item Utilizzo di DirectX e Nebula Engine
-		\end{itemize}
-		\item Programmazione C\#
-		\begin{itemize}
-			\item Utilizzo delle librerie grafiche XNA
-			\item Gestione 3D delle telecamere (principalmente orbital camera, third person camera)
-			\item Implementazione dell'algoritmo Convex Hull per la creazione di mesh fisiche
-			\item Gestione della GUI
-			\item Implementazione del Frustum Culling
-			\item Implementazione di A* per l'intelligenza artificiale dei nemici
-		\end{itemize}
-		\item Programmazione di gameplay del gioco Evil Heroes
-		\begin{itemize}
-			\item Playlist di video di gameplay:
-			\newline{}
-			\url{https://www.youtube.com/playlist?list=PL3bhmuxOZlohK9x4cdzjEwoKqdPXbryAy}
-			\item Movimento dei nemici verso il personaggio principale tramite pahtfinding
-			\item Implementazione della HUD
-		\end{itemize}
-		\item Utilizzo di SVN e Microsoft Team Foundation Version Control
-	\end{itemize}
+	%\begin{itemize}
+	%	\item Programmazione C\textbackslash C++
+	%	\begin{itemize}
+	%		\item Utilizzo di DirectX e Nebula Engine
+	%	\end{itemize}
+	%	\item Programmazione C\#
+	%	\begin{itemize}
+	%		\item Utilizzo delle librerie grafiche XNA
+	%		\item Gestione 3D delle telecamere (principalmente orbital camera, third person camera)
+	%		\item Implementazione dell'algoritmo Convex Hull per la creazione di mesh fisiche
+	%		\item Gestione della GUI
+	%		\item Implementazione del Frustum Culling
+	%		\item Implementazione di A* per l'intelligenza artificiale dei nemici
+	%	\end{itemize}
+	%	\item Programmazione di gameplay del gioco Evil Heroes
+	%	\begin{itemize}
+	%		\item Playlist di video di gameplay:
+	%		\newline{}
+	%		\url{https://www.youtube.com/playlist?list=PL3bhmuxOZlohK9x4cdzjEwoKqdPXbryAy}
+	%		\item Movimento dei nemici verso il personaggio principale tramite pahtfinding
+	%		\item Implementazione della HUD
+	%	\end{itemize}
+	%	\item Utilizzo di SVN e Microsoft Team Foundation Version Control
+	%\end{itemize}
 }
 
 \subsection{Formative}
@@ -203,26 +206,20 @@
 {
 	\begin{itemize}
 		\item Sviluppo di un'applicazione Android per il Museo di Antropologia "Giuseppe Sergi" di Roma
-		\item Utilizzo del motore grafico Unity 3D
-		\item Implementazione di un'activity per la visualizzazione di modelli 3D di crani esposti al museo
+		\item Utilizzo del motore grafico Unity
+		%\item Implementazione di un'activity per la visualizzazione di modelli 3D di crani esposti al museo
 		\item Pubblicazione su Google Play
 		\newline{}
 		\url{https://play.google.com/store/apps/details?id=sapienza.informatica.man}
 	\end{itemize}
 }
 
-\cventry{04/2014--06/2014}{Programmatore}{Universit\`{a} degli Studi "La Sapienza"}{Roma}{}
+\cventry{04/2014--06/2014}{Game Developer}{Universit\`{a} degli Studi "La Sapienza"}{Roma}{}
 {
-	\url{https://www.facebook.com/differenziati.game/}
-	\newline{}
-	\url{http://www.electricitylab.net/blog/9-news/46-differenziati-un-tuo-gesto-migliorera-il-mondo.html}
-	\newline{}
-	\url{http://gamificationlab.uniroma1.it/laboratorio/progetto-gamificationlab-2014}
 	\begin{itemize}
-		\item Sviluppo di un piccolo gioco sulla raccolta differenziata
-		\item Utilizzo di C\#, Unity 3D, Arduino, Kinect for Windows SDK
+		\item Game design e sviluppo del gioco \gioco{Differenziati} sulla raccolta differenziata con Unity
+		%\item Utilizzo di C\#, Unity 3D, Arduino, Kinect for Windows SDK
 		\item Presentazione alla fiera Maker Faire di Roma
-		\newline{} \url{http://gamificationlab.uniroma1.it/archivionotizie/il-prototipo-del-gioco-differenziati-selezionato-alla-maker-faire}
 	\end{itemize}
 }
 
@@ -231,9 +228,24 @@
 %----------------------------------------------------------------------------------------
 
 \section{ISTRUZIONE}
-\cventry{2001--2006}{Diploma di Ragioniere Programmatore}{ITC Paolo Dagomari}{Via di Reggiana, 86, 59100 - Prato (Italia)}{}
+\cventry{2013--2016}{Laurea Magistrale in Informatica}{Universit\`{a} degli Studi di Roma "La Sapienza"}{Via Salaria, 113, 00198 - Roma (Italia)}
 {
-	%\url{http://www.itesdagomari.it/ }
+	\newline{}
+	\textit{\textbf{Votazione conseguita:} 110 e lode/110}
+}
+{
+	%\url{http://www.studiareinformatica.uniroma1.it}
+	%\begin{itemize}
+	%	\item Studio e programmazione in ambito della grafica computazionale (algoritmo di ray tracing, pipeline grafica, OpenGL, GLSL)
+	%	\item Elaborazione delle immagini nell'ambito della visione artificiale e dei sistemi biometrici (utilizzo di OpenCV)
+	%	\item Studio nell'ambito dell'Information Retrivial (utilizzo delle Twitter API, tramite Twitter4j)
+	%	\item Studio di Big Data e utilizzo di Hadoop tramite Amazon Web Service
+	%	\item Studio nell'ambito dell'informatica teorica (calcolabilit\`{a}, complessit\`{a}, lambda calcolo)
+	%	\item Studio nell'ambito della gamification e utilizzo del motore graficio Unity
+	%	\item Studio dell'interazione tra uomo e macchina, anche tramite sistemi multimodali
+	%	\item Studio approfondito sulla progettazione, gestione delle reti e cloud computing
+	%	\item Studio teorico e applicazione pratica di varie tecniche di Machine Learning
+	%\end{itemize}
 }
 
 
@@ -244,59 +256,44 @@
 }
 {
 %\url{http://www.studiareinformatica.uniroma1.it}
-	\begin{itemize}
-		\item Conoscenze matematiche avanzate
-		\item Conoscenze di programmazione in C e Java
-		\item Conoscenze di linguaggi funzionali
-		\item Conoscenze base sull'architettura di rete, modelli ISO-OSI e TCP/IP
-		\item Conoscenze a basso livello nei sistemi operativi UNIX
-		\item Conoscenze dell'architettura di un elaboratore
-		\item Conoscenze riguardo la progettazione e l'analisi di un software
-		\item Conoscenze teoriche e pratiche riguardo le basi di dati
-		\item Progettazione e analisi di algoritmi
-	\end{itemize}
+	%\begin{itemize}
+		%\item Conoscenze matematiche avanzate
+		%\item Conoscenze di programmazione in C e Java
+		%\item Conoscenze di linguaggi funzionali
+		%\item Conoscenze base sull'architettura di rete, modelli ISO-OSI e TCP/IP
+		%\item Conoscenze a basso livello nei sistemi operativi UNIX
+		%\item Conoscenze dell'architettura di un elaboratore
+		%\item Conoscenze riguardo la progettazione e l'analisi di un software
+		%\item Conoscenze teoriche e pratiche riguardo le basi di dati
+		%\item Progettazione e analisi di algoritmi
+	%\end{itemize}
 }
 
 
-\cventry{2007--2008}{Certificato in Videogame Programming}{Accademia Italiana Videogiochi}{Viale Ippocrate, 73, 00161 - Roma (Italia)}{}
+\cventry{2007--2008}{Certificato in Videogame Developing}{Accademia Italiana Videogiochi}{Viale Ippocrate, 73, 00161 - Roma (Italia)}{}
 {
 	%\url{http://www.aiv01.it}
-	\begin{itemize}
-		\item Programmazione in linguaggi C\textbackslash C++
-		\item Programmazione in linguaggio C\# Orientato a Oggetti
-		\item Utilizzo di Microsoft Visual Studio 2007/2010
-		\item Utilizzo di sistemi di software di controllo versione CVS
-		\item Programmazione con DirectX 9.0c
-		\item Programmazione di pixel shader e vertex shader con linguaggio HLSL
-	\end{itemize}
+	%\begin{itemize}
+		%\item Programmazione in linguaggi C\textbackslash C++
+		%\item Programmazione in linguaggio C\# Orientato a Oggetti
+		%\item Utilizzo di Microsoft Visual Studio 2007/2010
+		%\item Utilizzo di sistemi di software di controllo versione CVS
+		%\item Programmazione con DirectX 9.0c
+		%\item Programmazione di pixel shader e vertex shader con linguaggio HLSL
+	%\end{itemize}
 }
 
 
-\cventry{2013--2016}{Laurea Magistrale in Informatica}{Universit\`{a} degli Studi di Roma "La Sapienza"}{Via Salaria, 113, 00198 - Roma (Italia)}
+\cventry{2001--2006}{Diploma di Ragioniere Programmatore}{ITC Paolo Dagomari}{Via di Reggiana, 86, 59100 - Prato (Italia)}{}
 {
-	\newline{}
-	\textit{\textbf{Votazione conseguita:} 110 e lode/110}
-}
-{
-	%\url{http://www.studiareinformatica.uniroma1.it}
-	\begin{itemize}
-		\item Studio e programmazione in ambito della grafica computazionale (algoritmo di ray tracing, pipeline grafica, OpenGL, GLSL)
-		\item Elaborazione delle immagini nell'ambito della visione artificiale e dei sistemi biometrici (utilizzo di OpenCV)
-		\item Studio nell'ambito dell'Information Retrivial (utilizzo delle Twitter API, tramite Twitter4j)
-		\item Studio di Big Data e utilizzo di Hadoop tramite Amazon Web Service
-		\item Studio nell'ambito dell'informatica teorica (calcolabilit\`{a}, complessit\`{a}, lambda calcolo)
-		\item Studio nell'ambito della gamification e utilizzo del motore graficio Unity
-		\item Studio dell'interazione tra uomo e macchina, anche tramite sistemi multimodali
-		\item Studio approfondito sulla progettazione, gestione delle reti e cloud computing
-		\item Studio teorico e applicazione pratica di varie tecniche di Machine Learning
-	\end{itemize}
+	%\url{http://www.itesdagomari.it/ }
 }
 
 \section{TESI DI LAUREA MAGISTRALE}
 
 \cvitem{Titolo}{\emph{Un Sistema per l'Analisi dei Cambiamenti in Immagini Acquisite da UAV per la Sorveglianza Attiva}}
-\cvitem{Relatore}{Professore Luigi Cinque}
-\cvitem{Descrizione}{Progettazione e sviluppo di un sistema di sorveglianza attiva che ha l'obiettivo di rilevare dei cambiamenti, in particolare in ambienti outdoor non urbani. Tale sistema dovr\`{a} analizzare le immagini aeree acqusite da un drone UAV che monitora una specifica zona. Il sistema \`{e} stato sviluppato in linguaggio C++ con l'ausilio della libreria OpenCV.}
+%\cvitem{Relatore}{Professore Luigi Cinque}
+%\cvitem{Descrizione}{Progettazione e sviluppo di un sistema di sorveglianza attiva che ha l'obiettivo di rilevare dei cambiamenti, in particolare in ambienti outdoor non urbani. Tale sistema dovr\`{a} analizzare le immagini aeree acqusite da un drone UAV che monitora una specifica zona. Il sistema \`{e} stato sviluppato in linguaggio C++ con l'ausilio della libreria OpenCV.}
 
 %----------------------------------------------------------------------------------------
 %	COMMUNICATION SKILLS SECTION
@@ -304,8 +301,8 @@
 
 \section{COMPETENZE COMUNICATIVE}
 
-\cvitem{}{Buone competenze comunicative in team di sviluppo acquisite grazie alle esperienze lavorative.}
-\cvitem{}{Buone capacit\`{a} di comunicazione davanti a un pubblico di persone, acquisite durante alcune presentazioni e conferenze in ambito universitario.}
+\cvitem{}{Ottime competenze comunicative in team di sviluppo acquisite grazie alle esperienze lavorative.}
+%\cvitem{}{Ottime capacit\`{a} di comunicazione davanti a un pubblico di persone, acquisite durante alcune presentazioni e conferenze in ambito universitario.}
 
 
 %----------------------------------------------------------------------------------------
@@ -314,8 +311,8 @@
 
 \section{COMPETENZE PROFESSIONALI}
 
-\cvitem{Completa}{C\textbackslash C++, C\#, Unreal Engine 4 \& 5, Microsoft Visual Studio, Blueprint}
-\cvitem{Avanzata}{Java, SQL, Perforce Helix Core, Jira, Confluence, Swarm, Jenkins}
+\cvitem{Completa}{Level Design, Technical Design, Game Design, UX Design, Blueprint, Unreal Engine 5 \& 4, Microsoft Visual Studio, Perforce Helix Core, Jira, Confluence, C\textbackslash C++, C\#}
+\cvitem{Avanzata}{Swarm, Jenkins, Java, SQL}
 \cvitem{Buone\textbackslash Ottime}{Unity 3D, OpenCV, Microsoft .Net, XNA, Windows Phone SDK, NetBeans, Eclipse, \LaTeX, JSP, HTML, Javascript, jQuery, Google Charts}
 \cvitem{Sufficiente}{OpenGL, Boost C++, DirectX, HLSL, GLSL, Twitter4j, SQL, Linguaggi funzionali, Programmazione Assembly di architetture MIPS R2000/R3000, Android SDK, CiscoIOS, Amazon Web Services, Hadoop, PHP, Wordpress, phpMyAdmin, MySQL, Konckout.js}
 
@@ -326,6 +323,7 @@
 \section{CONOSCENZE LINGUISTICHE}
 
 \cvitemwithcomment{Lingua Madre}{Italiano}{}
+\vspace{\baselineskip} % riga vuota sotto Lingua Madre
 
 \cvitemwithcomment{Inglese}
 {%
@@ -337,6 +335,8 @@
 		\textcolor{cvcolor}{Ascolto}         & \textcolor{cvcolor}{Lettura}        &  \textcolor{cvcolor}{Orale} &  \textcolor{cvcolor}{Orale} & -       \\             B1                & B2              & B1                 & B1                & B2      \\ \bottomrule
 	\end{tabular}%
 }{}
+
+\vspace{\baselineskip} % riga vuota tra Inglese e Tedesco
 
 \cvitemwithcomment{Tedesco}
 {%
