@@ -33,11 +33,11 @@
 
 
 \usepackage{booktabs}
-\usepackage[scale=0.75]{geometry} % Reduce document margins
+\usepackage[scale=0.87]{geometry} % Reduce document margins
 \usepackage[final]{pdfpages}
 
 \definecolor{cvcolor}{RGB}{56, 115, 178}
-\newcommand{\gioco}[1]{\textbf{\textcolor{red}{#1}}} % nomi dei giochi: grassetto rosso
+\newcommand{\gioco}[1]{\textbf{\textcolor{cvcolor}{#1}}} % nomi dei giochi: grassetto blu
 
 
 %\setlength{\hintscolumnwidth}{3cm} % Uncomment to change the width of the dates column
@@ -74,14 +74,16 @@
 
 \makecvtitle % Print the CV title
 
+\section{PROFILO}
+\cvitem{}{\textbf{Game \& Level Designer} con \textbf{9 titoli pubblicati} su PC e console, dai giochi Milestone (\gioco{Hot Wheels Unleashed}, \gioco{MXGP}, \gioco{Supercross}) al mio gioco indie \gioco{Faroda}, di cui ho curato game design e level design di 101 livelli. Specializzato in \textbf{Unreal Engine 5} e Blueprint; oggi Technical Game Designer in AvantGarden Games.}
+
 \section{INFORMAZIONI PERSONALI}
 \noindent\begin{tabular}{@{}p{2.6cm}l@{}}
-\textbf{Nome}: & Dario Gangi \\
-\textbf{Provincia di}\newline\textbf{residenza}: & Pavia \\
+\textbf{Residenza}: & Provincia di Pavia \\
 \textbf{Cellulare}: & (+39) 333 65 67 094 \\
 \textbf{Email}: & dariogangi@hotmail.com \\
 %\textbf{Skype}: & dario.gangi \\
-\textbf{Linkedin}: & \url{https://www.linkedin.com/in/dario-gangi-130102132} \\
+\textbf{Linkedin}: & \href{https://www.linkedin.com/in/dario-gangi-130102132}{Profilo LinkedIn} \\
 \end{tabular}
 
 %----------------------------------------------------------------------------------------
@@ -94,7 +96,7 @@
 \cventry{12/2025-OGGI}{Technical Game Designer}{AvantGarden Games}{Milano - Full Remote}{}
 {
 	\begin{itemize}
-		\item Sviluppo di \gioco{Among the Trolls}: \url{https://www.youtube.com/watch?v=bzK-RPKkDm4}
+		\item Sviluppo di \gioco{Among the Trolls} (\href{https://www.youtube.com/watch?v=bzK-RPKkDm4}{Trailer})
 		\item Design della HUD di gioco
 		\item Design dei device di gioco: leve, porte, trap room, puzzle ambientali, shootable, ascensori
 	\end{itemize}
@@ -104,13 +106,12 @@
 {
 	\begin{itemize}
 		\item Sviluppo indipendente di videogiochi (game design e programmazione)
-		\item Sito: \url{https://www.pucciosoft.eu}
+		\item Sito: \href{https://www.pucciosoft.eu}{pucciosoft.eu}
 		\item \gioco{Faroda}: pubblicato il 19 Novembre 2026 su Steam ed Epic Games Store
 		\begin{itemize}
 			\item Game design dell'intero gioco
 			\item Level design di 101 livelli
-			\item \url{https://store.steampowered.com/app/3585880/Faroda/}
-			\item \url{https://store.epicgames.com/p/faroda-64c557?lang=it}
+			\item \href{https://store.steampowered.com/app/3585880/Faroda/}{Steam} $\cdot$ \href{https://store.epicgames.com/p/faroda-64c557?lang=it}{Epic Games Store}
 		\end{itemize}
 		\item In uscita su Nintendo Switch (2027)
 		\item Linguaggi utilizzati: Blueprint, C++
@@ -138,36 +139,13 @@
 	\end{itemize}
 }
 
-\cventry{02/2017--07/2017}{Web Developer}{EUCENTRE (European Centre for Training and Research in Earthquake Engineering)}{Pavia}{}
-{
-	\begin{itemize}
-		\item UX design e sviluppo web:
-		\begin{itemize}
-			\item DeSigna - applicazione web per la protezione civile
-			\item Intranet - gestionale interno di Eucentre
-			\item 7aese conference - sito della conferenza 7aese 
-		\end{itemize}
-		%\item Linguaggi utilizzati: Java (JSP), HTML, Javascript, SQL, PHP
-		%\item Strumenti utilizzati: Apache Tomcat, Eclipse, NetBeans, jQuery, Knockout.js, Google Charts, Notepad++, SVN, PostgreSQL, Wordpress, phpMyAdmin, MySQL
-	\end{itemize}
-}
+\cventry{02/2017--07/2017}{Web Developer}{EUCENTRE}{Pavia}{}{UX design e sviluppo web: DeSigna (protezione civile), intranet aziendale, sito di 7aese}
 
-\cventry{11/2012--04/2013}{App Developer}{Centro di Ricerca C.A.T.T.I.D. Universit\`{a} degli Studi "La Sapienza"}{Roma}{}
-{
-	\begin{itemize}
-		\item Tirocinio per Corso di Laurea Triennale in Informatica
-		\item UX design e sviluppo di un'applicazione per Windows Phone 7
-		\item Utilizzo di C\# e Windows Phone SDK 7.1
-	\end{itemize}
-}
+\cventry{11/2012--04/2013}{App Developer (tirocinio)}{Centro di Ricerca C.A.T.T.I.D., Universit\`{a} "La Sapienza"}{Roma}{}{UX design e sviluppo di un'applicazione per Windows Phone 7 in C\#}
 
 \cventry{11/2008--01/2011}{Game Developer}{AIV c\textbackslash o Elemental srl}{}{}
 {
-	\textbf{Attivit\`{a} o settore:} Game Development
-	\newline{}
-           \textbf{Progetto Sviluppato:} \gioco{Evil Heroes} (Xbox 360 - XBLA)
-	\newline{}
-	\url{https://www.youtube.com/watch?v=1DZfYs0DRuQ} 
+           \textbf{Progetto Sviluppato:} \gioco{Evil Heroes} (Xbox 360 - XBLA) (\href{https://www.youtube.com/watch?v=1DZfYs0DRuQ}{Trailer})
 	%\newline{}
 	%\url{http://www.elementaldesign.it/}
 	%\begin{itemize}
@@ -198,46 +176,16 @@
 
 \subsection{Formative}
 
-\cventry{02/2016--10/2016}{Programmatore}{Laboratorio di Visione Artificiale VisionLab (Universit\`{a} degli Studi "La Sapienza")}{Roma}{}
-{
-	\begin{itemize}
-		\item Sviluppo di un sistema di sorveglianza attiva commissionato dal Ministero della Difesa
-		\item Utilizzo di OpenCV e linguaggio C++
-	\end{itemize}
-}
-
-\cventry{05/2014--09/2014}{Programmatore}{Universit\`{a} degli Studi "La Sapienza"}{Roma}{}
-{
-	\begin{itemize}
-		\item Sviluppo di un'applicazione Android per il Museo di Antropologia "Giuseppe Sergi" di Roma
-		\item Utilizzo del motore grafico Unity
-		%\item Implementazione di un'activity per la visualizzazione di modelli 3D di crani esposti al museo
-		\item Pubblicazione su Google Play
-		\newline{}
-		\url{https://play.google.com/store/apps/details?id=sapienza.informatica.man}
-	\end{itemize}
-}
-
-\cventry{04/2014--06/2014}{Game Developer}{Universit\`{a} degli Studi "La Sapienza"}{Roma}{}
-{
-	\begin{itemize}
-		\item Game design e sviluppo del gioco \gioco{Differenziati} sulla raccolta differenziata con Unity
-		%\item Utilizzo di C\#, Unity 3D, Arduino, Kinect for Windows SDK
-		\item Presentazione alla fiera Maker Faire di Roma
-	\end{itemize}
-}
+\cventry{2014--2016}{Progetti universitari}{Universit\`{a} degli Studi "La Sapienza"}{Roma}{}{Sorveglianza attiva per il Ministero della Difesa (C++, OpenCV); app Android in Unity per il Museo di Antropologia (\href{https://play.google.com/store/apps/details?id=sapienza.informatica.man}{Google Play}); gioco \gioco{Differenziati} in Unity (Maker Faire Roma)}
 
 %----------------------------------------------------------------------------------------
 %	EDUCATION SECTION
 %----------------------------------------------------------------------------------------
 
 \section{ISTRUZIONE}
-\cventry{2013--2016}{Laurea Magistrale in Informatica}{Universit\`{a} degli Studi di Roma "La Sapienza"}{Via Salaria, 113, 00198 - Roma (Italia)}
-{
-	\newline{}
-	\textit{\textbf{Votazione conseguita:} 110 e lode/110}
-}
-{
+\cventry{2013--2016}{Laurea Magistrale in Informatica}{Sapienza Universit\`{a} di Roma}{}
+{\textit{voto 110 e lode/110}}
+{%
 	%\url{http://www.studiareinformatica.uniroma1.it}
 	%\begin{itemize}
 	%	\item Studio e programmazione in ambito della grafica computazionale (algoritmo di ray tracing, pipeline grafica, OpenGL, GLSL)
@@ -253,12 +201,9 @@
 }
 
 
-\cventry{2007--2013}{Laurea Triennale in Informatica}{Universit\`{a} degli Studi "La Sapienza"}{Via Salaria, 113, 00198 - Roma (Italia)}
-{
-	\newline{}
-	\textit{\textbf{Votazione conseguita:} 103/110}
-}
-{
+\cventry{2007--2013}{Laurea Triennale in Informatica}{Sapienza Universit\`{a} di Roma}{}
+{\textit{voto 103/110}}
+{%
 %\url{http://www.studiareinformatica.uniroma1.it}
 	%\begin{itemize}
 		%\item Conoscenze matematiche avanzate
@@ -274,8 +219,8 @@
 }
 
 
-\cventry{2007--2008}{Certificato in Videogame Developing}{Accademia Italiana Videogiochi}{Viale Ippocrate, 73, 00161 - Roma (Italia)}{}
-{
+\cventry{2007--2008}{Certificato in Videogame Developing}{Accademia Italiana Videogiochi}{Roma}{}
+{%
 	%\url{http://www.aiv01.it}
 	%\begin{itemize}
 		%\item Programmazione in linguaggi C\textbackslash C++
@@ -288,27 +233,6 @@
 }
 
 
-\cventry{2001--2006}{Diploma di Ragioniere Programmatore}{ITC Paolo Dagomari}{Via di Reggiana, 86, 59100 - Prato (Italia)}{}
-{
-	%\url{http://www.itesdagomari.it/ }
-}
-
-\section{TESI DI LAUREA MAGISTRALE}
-
-\cvitem{Titolo}{\emph{Un Sistema per l'Analisi dei Cambiamenti in Immagini Acquisite da UAV per la Sorveglianza Attiva}}
-%\cvitem{Relatore}{Professore Luigi Cinque}
-%\cvitem{Descrizione}{Progettazione e sviluppo di un sistema di sorveglianza attiva che ha l'obiettivo di rilevare dei cambiamenti, in particolare in ambienti outdoor non urbani. Tale sistema dovr\`{a} analizzare le immagini aeree acqusite da un drone UAV che monitora una specifica zona. Il sistema \`{e} stato sviluppato in linguaggio C++ con l'ausilio della libreria OpenCV.}
-
-%----------------------------------------------------------------------------------------
-%	COMMUNICATION SKILLS SECTION
-%----------------------------------------------------------------------------------------
-
-\section{COMPETENZE COMUNICATIVE}
-
-\cvitem{}{Ottime competenze comunicative in team di sviluppo acquisite grazie alle esperienze lavorative.}
-%\cvitem{}{Ottime capacit\`{a} di comunicazione davanti a un pubblico di persone, acquisite durante alcune presentazioni e conferenze in ambito universitario.}
-
-
 %----------------------------------------------------------------------------------------
 %	COMPUTER SKILLS SECTION
 %----------------------------------------------------------------------------------------
@@ -318,7 +242,6 @@
 \cvitem{Completa}{Level Design, Technical Design, Game Design, UX Design, Blueprint, Unreal Engine 5 \& 4, Microsoft Visual Studio, Perforce Helix Core, Jira, Confluence, C\textbackslash C++, C\#}
 \cvitem{Avanzata}{Swarm, Jenkins, Java, SQL}
 \cvitem{Buone\textbackslash Ottime}{Unity 3D, OpenCV, Microsoft .Net, XNA, Windows Phone SDK, NetBeans, Eclipse, \LaTeX, JSP, HTML, Javascript, jQuery, Google Charts}
-\cvitem{Sufficiente}{OpenGL, Boost C++, DirectX, HLSL, GLSL, Twitter4j, Linguaggi funzionali, Programmazione Assembly di architetture MIPS R2000/R3000, Android SDK, CiscoIOS, Amazon Web Services, Hadoop, PHP, Wordpress, phpMyAdmin, MySQL, Knockout.js}
 
 %----------------------------------------------------------------------------------------
 %	LANGUAGES SECTION
@@ -327,7 +250,6 @@
 \section{CONOSCENZE LINGUISTICHE}
 
 \cvitemwithcomment{Lingua Madre}{Italiano}{}
-\vspace{\baselineskip} % riga vuota sotto Lingua Madre
 
 \cvitemwithcomment{Inglese}
 {%
@@ -340,7 +262,6 @@
 	\end{tabular}%
 }{}
 
-\vspace{\baselineskip} % riga vuota tra Inglese e Tedesco
 
 \cvitemwithcomment{Tedesco}
 {%
@@ -359,11 +280,7 @@
 
 \section{Interessi}
 
-\renewcommand{\listitemsymbol}{-~} % Changes the symbol used for lists
-
-\cvlistdoubleitem{Retrogaming}{Game Design}
-\cvlistdoubleitem{Informatica}{Elettronica}
-\cvlistdoubleitem{Fumetti}{Cinema}
+\cvitem{}{Retrogaming, Game Design, Informatica, Elettronica, Fumetti, Cinema}
 
 %----------------------------------------------------------------------------------------
 

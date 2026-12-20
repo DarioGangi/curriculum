@@ -33,11 +33,11 @@
 
 
 \usepackage{booktabs}
-\usepackage[scale=0.75]{geometry} % Reduce document margins
+\usepackage[scale=0.87]{geometry} % Reduce document margins
 \usepackage[final]{pdfpages}
 
 \definecolor{cvcolor}{RGB}{56, 115, 178}
-\newcommand{\gioco}[1]{\textbf{\textcolor{red}{#1}}} % game titles: bold red
+\newcommand{\gioco}[1]{\textbf{\textcolor{cvcolor}{#1}}} % game titles: bold blue
 
 
 %\setlength{\hintscolumnwidth}{3cm} % Uncomment to change the width of the dates column
@@ -74,14 +74,16 @@
 
 \makecvtitle % Print the CV title
 
+\section{PROFILE}
+\cvitem{}{\textbf{Game \& Level Designer} with \textbf{9 shipped titles} on PC and consoles, from Milestone games (\gioco{Hot Wheels Unleashed}, \gioco{MXGP}, \gioco{Supercross}) to my indie game \gioco{Faroda}, where I did the game design and the level design of 101 levels. Specialised in \textbf{Unreal Engine 5} and Blueprint; currently Technical Game Designer at AvantGarden Games.}
+
 \section{PERSONAL INFORMATION}
 \noindent\begin{tabular}{@{}p{2.6cm}l@{}}
-\textbf{Name}: & Dario Gangi \\
 \textbf{Location}: & Province of Pavia, Italy \\
 \textbf{Mobile}: & (+39) 333 65 67 094 \\
 \textbf{Email}: & dariogangi@hotmail.com \\
 %\textbf{Skype}: & dario.gangi \\
-\textbf{LinkedIn}: & \url{https://www.linkedin.com/in/dario-gangi-130102132} \\
+\textbf{LinkedIn}: & \href{https://www.linkedin.com/in/dario-gangi-130102132}{LinkedIn profile} \\
 \end{tabular}
 
 %----------------------------------------------------------------------------------------
@@ -94,7 +96,7 @@
 \cventry{12/2025-PRESENT}{Technical Game Designer}{AvantGarden Games}{Milan - Full Remote}{}
 {
 	\begin{itemize}
-		\item Development of \gioco{Among the Trolls}: \url{https://www.youtube.com/watch?v=bzK-RPKkDm4}
+		\item Development of \gioco{Among the Trolls} (\href{https://www.youtube.com/watch?v=bzK-RPKkDm4}{Trailer})
 		\item In-game HUD design
 		\item Design of gameplay devices: levers, doors, trap rooms, environmental puzzles, shootables, elevators
 	\end{itemize}
@@ -104,13 +106,12 @@
 {
 	\begin{itemize}
 		\item Independent video game development (game design and programming)
-		\item Website: \url{https://www.pucciosoft.eu}
+		\item Website: \href{https://www.pucciosoft.eu}{pucciosoft.eu}
 		\item \gioco{Faroda}: released on 19 November 2026 on Steam and Epic Games Store
 		\begin{itemize}
 			\item Game design of the entire game
 			\item Level design of 101 levels
-			\item \url{https://store.steampowered.com/app/3585880/Faroda/}
-			\item \url{https://store.epicgames.com/p/faroda-64c557}
+			\item \href{https://store.steampowered.com/app/3585880/Faroda/}{Steam} $\cdot$ \href{https://store.epicgames.com/p/faroda-64c557}{Epic Games Store}
 		\end{itemize}
 		\item Coming to Nintendo Switch (2027)
 		\item Languages: Blueprint, C++
@@ -138,110 +139,37 @@
 	\end{itemize}
 }
 
-\cventry{02/2017--07/2017}{Web Developer}{EUCENTRE (European Centre for Training and Research in Earthquake Engineering)}{Pavia}{}
-{
-	\begin{itemize}
-		\item UX design and web development:
-		\begin{itemize}
-			\item DeSigna - web application for civil protection
-			\item Intranet - Eucentre's internal management system
-			\item 7aese conference - website of the 7aese conference
-		\end{itemize}
-		%\item Languages: Java (JSP), HTML, JavaScript, SQL, PHP
-		%\item Tools: Apache Tomcat, Eclipse, NetBeans, jQuery, Knockout.js, Google Charts, Notepad++, SVN, PostgreSQL, WordPress, phpMyAdmin, MySQL
-	\end{itemize}
-}
+\cventry{02/2017--07/2017}{Web Developer}{EUCENTRE}{Pavia}{}{UX design and web development: DeSigna (civil protection), company intranet, 7aese website}
 
-\cventry{11/2012--04/2013}{App Developer}{C.A.T.T.I.D. Research Centre, Sapienza University of Rome}{Rome}{}
-{
-	\begin{itemize}
-		\item Internship for the Bachelor's Degree in Computer Science
-		\item UX design and development of a Windows Phone 7 application
-		\item C\# and Windows Phone SDK 7.1
-	\end{itemize}
-}
+\cventry{11/2012--04/2013}{App Developer (internship)}{C.A.T.T.I.D. Research Centre, Sapienza University of Rome}{Rome}{}{UX design and development of a Windows Phone 7 app in C\#}
 
 \cventry{11/2008--01/2011}{Game Developer}{AIV c\textbackslash o Elemental srl}{}{}
 {
-	\textbf{Field:} Game Development
-	\newline{}
-	\textbf{Project:} \gioco{Evil Heroes} (Xbox 360 - XBLA)
-	\newline{}
-	\url{https://www.youtube.com/watch?v=1DZfYs0DRuQ}
+	\textbf{Project:} \gioco{Evil Heroes} (Xbox 360 - XBLA) (\href{https://www.youtube.com/watch?v=1DZfYs0DRuQ}{Trailer})
 }
 
 \subsection{Academic Projects}
 
-\cventry{02/2016--10/2016}{Programmer}{VisionLab Computer Vision Laboratory (Sapienza University of Rome)}{Rome}{}
-{
-	\begin{itemize}
-		\item Development of an active surveillance system commissioned by the Italian Ministry of Defence
-		\item OpenCV and C++
-	\end{itemize}
-}
-
-\cventry{05/2014--09/2014}{Programmer}{Sapienza University of Rome}{Rome}{}
-{
-	\begin{itemize}
-		\item Development of an Android app for the "Giuseppe Sergi" Museum of Anthropology in Rome
-		\item Unity game engine
-		\item Published on Google Play
-		\newline{}
-		\url{https://play.google.com/store/apps/details?id=sapienza.informatica.man}
-	\end{itemize}
-}
-
-\cventry{04/2014--06/2014}{Game Developer}{Sapienza University of Rome}{Rome}{}
-{
-	\begin{itemize}
-		\item Game design and development of \gioco{Differenziati}, a game about recycling, in Unity
-		\item Presented at Maker Faire Rome
-	\end{itemize}
-}
+\cventry{2014--2016}{University projects}{Sapienza University of Rome}{Rome}{}{Active surveillance system for the Italian Ministry of Defence (C++, OpenCV); Android app in Unity for the Museum of Anthropology (\href{https://play.google.com/store/apps/details?id=sapienza.informatica.man}{Google Play}); \gioco{Differenziati}, a Unity game (Maker Faire Rome)}
 
 %----------------------------------------------------------------------------------------
 %	EDUCATION SECTION
 %----------------------------------------------------------------------------------------
 
 \section{EDUCATION}
-\cventry{2013--2016}{Master's Degree in Computer Science}{Sapienza University of Rome}{Via Salaria, 113, 00198 - Rome (Italy)}
-{
-	\newline{}
-	\textit{\textbf{Final grade:} 110 cum laude/110}
-}
-{
-}
+\cventry{2013--2016}{Master's Degree in Computer Science}{Sapienza University of Rome}{}
+{\textit{grade 110 cum laude/110}}
+{}
 
 
-\cventry{2007--2013}{Bachelor's Degree in Computer Science}{Sapienza University of Rome}{Via Salaria, 113, 00198 - Rome (Italy)}
-{
-	\newline{}
-	\textit{\textbf{Final grade:} 103/110}
-}
-{
-}
+\cventry{2007--2013}{Bachelor's Degree in Computer Science}{Sapienza University of Rome}{}
+{\textit{grade 103/110}}
+{}
 
 
-\cventry{2007--2008}{Certificate in Videogame Development}{Accademia Italiana Videogiochi}{Viale Ippocrate, 73, 00161 - Rome (Italy)}{}
-{
-}
+\cventry{2007--2008}{Certificate in Videogame Development}{Accademia Italiana Videogiochi}{Rome}{}
+{}
 
-
-\cventry{2001--2006}{High School Diploma in Accounting and Programming}{ITC Paolo Dagomari}{Via di Reggiana, 86, 59100 - Prato (Italy)}{}
-{
-}
-
-\section{MASTER'S THESIS}
-
-\cvitem{Title}{\emph{A System for Change Analysis in UAV-Acquired Images for Active Surveillance}}
-
-%----------------------------------------------------------------------------------------
-%	COMMUNICATION SKILLS SECTION
-%----------------------------------------------------------------------------------------
-
-\section{COMMUNICATION SKILLS}
-
-\cvitem{}{Excellent communication skills within development teams, gained through work experience.}
 
 %----------------------------------------------------------------------------------------
 %	COMPUTER SKILLS SECTION
@@ -252,7 +180,6 @@
 \cvitem{Expert}{Level Design, Technical Design, Game Design, UX Design, Blueprint, Unreal Engine 5 \& 4, Microsoft Visual Studio, Perforce Helix Core, Jira, Confluence, C\textbackslash C++, C\#}
 \cvitem{Advanced}{Swarm, Jenkins, Java, SQL}
 \cvitem{Good}{Unity 3D, OpenCV, Microsoft .Net, XNA, Windows Phone SDK, NetBeans, Eclipse, \LaTeX, JSP, HTML, JavaScript, jQuery, Google Charts}
-\cvitem{Basic}{OpenGL, Boost C++, DirectX, HLSL, GLSL, Twitter4j, Functional languages, MIPS R2000/R3000 Assembly, Android SDK, Cisco IOS, Amazon Web Services, Hadoop, PHP, WordPress, phpMyAdmin, MySQL, Knockout.js}
 
 %----------------------------------------------------------------------------------------
 %	LANGUAGES SECTION
@@ -261,7 +188,6 @@
 \section{LANGUAGES}
 
 \cvitemwithcomment{Native}{Italian}{}
-\vspace{\baselineskip}
 
 \cvitemwithcomment{English}
 {%
@@ -274,7 +200,6 @@
 	\end{tabular}%
 }{}
 
-\vspace{\baselineskip}
 
 \cvitemwithcomment{German}
 {%
@@ -293,10 +218,6 @@
 
 \section{INTERESTS}
 
-\renewcommand{\listitemsymbol}{-~} % Changes the symbol used for lists
-
-\cvlistdoubleitem{Retrogaming}{Game Design}
-\cvlistdoubleitem{Computer Science}{Electronics}
-\cvlistdoubleitem{Comics}{Cinema}
+\cvitem{}{Retrogaming, Game Design, Computer Science, Electronics, Comics, Cinema}
 
 \end{document}
